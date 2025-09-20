@@ -1,3 +1,10 @@
+![Addind Notes](./screenshots/Addind%20Notes.png)
+![Adding the notes ](./screenshots/Adding%20the%20notes%20.gif)
+![Home page preview](./screenshots/Home%20page%20preview.gif)
+![Home Page](./screenshots/Home%20Page.png)
+![Process of Running the application](./screenshots/Process%20of%20Running%20the%20application.gif)
+![While adding the Notes](./screenshots/While%20adding%20the%20Notes.png)
+
 # Keeper App 📒
 
 The **Keeper App** is a simple yet powerful note-taking application built using **React.js**.  
